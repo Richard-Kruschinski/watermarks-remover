@@ -288,6 +288,15 @@ python3 service/scripts/server.py --host 127.0.0.1 --port 8765
 
 See [docs/windows-autostart.md](docs/windows-autostart.md) for auto-starting the service at Windows login without Docker.
 
+Two batch helpers in the repo root run the Layer B rewrite through a local
+Ollama (`qwen2.5:14b` at `http://127.0.0.1:11434`, 900 s timeout; edit the
+settings block at the top of each file):
+
+| File | Use |
+| --- | --- |
+| `umschreiben-zwischenablage.bat` | Copy text (Ctrl+C), double-click. The rewrite is shown and put back on the clipboard. |
+| `umschreibenPDF.bat` | Drag one or more text files (`.md`, `.txt`) onto it. Writes `<name>.rewritten.<ext>` next to each file. PDFs are refused. |
+
 For the whole infra (core + optional harness/heavy backends), see [Docker / compose](#docker--compose) below.
 
 Optional system tools (auto-used when present — preinstalled in the core Docker image):

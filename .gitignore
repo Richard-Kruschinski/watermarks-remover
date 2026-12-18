@@ -40,6 +40,8 @@
 !/SECURITY.md
 !/stealer/
 !/stealer/**
+!/umschreiben-zwischenablage.bat
+!/umschreibenPDF.bat
 
 # Exceptions even inside allowed trees
 .env
